@@ -5,7 +5,7 @@
 # KV Bindings and Secrets are configured via the Cloudflare Dashboard.
 # =============================================================================
 
-name = "hero-api-1"
+name = "hero-api-5"
 main = "src/index.ts"
 
 # Workers runtime behavior version.
